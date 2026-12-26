@@ -1,0 +1,57 @@
+{
+  "interchange_sender_id": "BUYER-DEMO",
+  "interchange_receiver_id": "SELLER-DEMO",
+  "interchange_control_ref": "INT00001",
+  "message_ref_number": "MSG00001",
+  "order_number": "PO-2026-001",
+  "preparation_time": "2026-12-26T09:00:00Z",
+  "order_date": "2026-12-26",
+  "delivery_date": "2027-01-05",
+  "currency": "EUR",
+  "buyer": {
+    "name": "Demo Buyer",
+    "id": "BUYER01",
+    "lines": ["Example Street 1"],
+    "city": "Vilnius",
+    "postal_code": "01101",
+    "country": "LT"
+  },
+  "seller": {
+    "name": "Demo Supplier",
+    "id": "SELLER01",
+    "lines": ["Example Street 2"],
+    "city": "Kaunas",
+    "country": "LT"
+  },
+  "payment_days": 30,
+  "delivery_terms_code": "EXW",
+  "transport_mode_code": "3",
+  "items": [
+    {
+      "line_number": 1,
+      "buyer_item_code": "ITEM001",
+      "supplier_item_code": "SUP-001",
+      "quantity": "10",
+      "unit_price": "25.50",
+      "unit_of_measure": "PCE",
+      "description": "Widget + spare part",
+      "tax_rate": "21",
+      "amount": "255.00"
+    },
+    {
+      "line_number": 2,
+      "buyer_item_code": "ITEM002",
+      "supplier_item_code": "SUP-002",
+      "quantity": "5",
+      "unit_price": "99.99",
+      "unit_of_measure": "PCE",
+      "description": "Gadget Pro",
+      "tax_rate": "21",
+      "amount": "499.95"
+    }
+  ],
+  "total_amount": "754.95",
+  "total_lines": 2,
+  "total_quantity": "15",
+  "test_indicator": 1
+}
